@@ -14,14 +14,14 @@ output "public_subnet_ids" {
   
 }
 
-output "public_private_ids" {
+output "private_subnet_ids" {
 
     value = aws_subnet.private[*].id
   
 }
 
 
-output "public_databse_ids" {
+output "database_subnet_ids" {
 
     value = aws_subnet.database[*].id
   
