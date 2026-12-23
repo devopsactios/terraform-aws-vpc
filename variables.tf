@@ -25,7 +25,7 @@ variable "vpc_tags" {
 
 variable "public_subnet_cidrs" {
     type = list
-    default = ["10.0.0.1/24", "10.0.0.2/24"]
+    default = ["10.0.1.0/24", "10.0.2.0/24"]
 }
 
 variable "public_subnet_tags" {
@@ -35,7 +35,7 @@ variable "public_subnet_tags" {
 
 variable "private_subnet_cidrs" {
     type = list
-    default = ["10.0.0.11/24", "10.0.0.12/24"]
+    default = ["10.0.11.0/24", "10.0.12.0/24"]
   
 }
 
@@ -47,7 +47,7 @@ variable "private_subnet_tags" {
 
 variable "database_subnet_cidrs" {
     type = list
-    default = ["10.0.0.21/24", "10.0.0.22/24"]
+    default = ["10.0.21.0/24", "10.0.22.0/24"]
   
 }
 
