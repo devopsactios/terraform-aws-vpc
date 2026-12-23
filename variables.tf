@@ -18,7 +18,7 @@ variable "vpc_cidr" {
   
 }
 
-variable "vpc_tags" {
+variable "vpc_final_tags" {
      type = map
      default = {}
 }
@@ -75,7 +75,7 @@ variable "database_route_table_tags" {
 
 
 
-variable "eip" {
+variable "eip_tags" {
 
     type = map 
     default = {}
