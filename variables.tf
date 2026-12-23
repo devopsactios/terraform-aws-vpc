@@ -18,7 +18,7 @@ variable "vpc_cidr" {
   
 }
 
-variable "vpc_final_tags" {
+variable "vpc_tags" {
      type = map
      default = {}
 }
